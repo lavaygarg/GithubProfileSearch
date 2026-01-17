@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <main class="page">
+        <section class="profile-panel">
+            <div class="panel-inner">
+                <header class="panel-header">
+                    <div class="search">
+                        <input id="search" class="search-input" placeholder="Search GitHub..." />
+                    </div>
+                    <div class="profile-meta">
+                        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="avatar" class="avatar">
+                        <div class="meta-text">
+                            <h1 class="name">GitHub</h1>
+                            <h1 class="tagline">How people build software.</h1>
+                        </div>
+                    </div>
+                    <div class="chips">
+                        <div class="chip"><strong>Followers</strong><span></span></div>
+                        <div class="chip"><strong>Following</strong><span></span></div>
+                        <div class="chip"><strong>Location</strong><span></span></div>
+                    </div>
+                </header>
+
+                <section class="repos">
+                    <div class="repo-grid" id="repoGrid">
+                    </div>
+                </section>
+
+                <footer class="panel-footer">
+                    <a href="#" class="view-all">View all repositories</a>
+                </footer>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
